@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefense.gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|solutionrelative:towerdefense.gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefense.gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|solutionrelative:towerdefense.gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefensedll\\oyunyoneticisi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|solutionrelative:towerdefensedll\\oyunyoneticisi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefensedll\\troll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|solutionrelative:towerdefensedll\\troll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefensedll\\okcukulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|solutionrelative:towerdefensedll\\okcukulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefensedll\\mermi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|solutionrelative:towerdefensedll\\mermi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefensedll\\kule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|solutionrelative:towerdefensedll\\kule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefensedll\\k\u0131rm\u0131z\u0131troll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|solutionrelative:towerdefensedll\\k\u0131rm\u0131z\u0131troll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefensedll\\h\u0131zl\u0131dusman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|solutionrelative:towerdefensedll\\h\u0131zl\u0131dusman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefensedll\\gucluork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|solutionrelative:towerdefensedll\\gucluork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefensedll\\dusman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|solutionrelative:towerdefensedll\\dusman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefensedll\\beyaztroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|solutionrelative:towerdefensedll\\beyaztroll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefensedll\\topcukulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11F912D1-9C5B-360B-2FAB-4A80B07D50FD}|TowerDefenseDLL\\TowerDefense.Motor.csproj|solutionrelative:towerdefensedll\\topcukulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefense.gui\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|solutionrelative:towerdefense.gui\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefense.gui\\towerdefense.gui.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|solutionrelative:towerdefense.gui\\towerdefense.gui.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefense.gui\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|solutionrelative:towerdefense.gui\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|c:\\users\\bayar\\source\\repos\\towerdefensedll\\towerdefense.gui\\menuekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|solutionrelative:towerdefense.gui\\menuekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\towerdefense.gui\\menuekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A65DA580-DEAB-473A-9E6C-21A883AE6D90}|TowerDefense.GUI\\TowerDefense.GUI.csproj|solutionrelative:towerdefense.gui\\menuekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\Form1.cs",
+              "RelativeDocumentMoniker": "TowerDefense.GUI\\Form1.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "TowerDefense.GUI\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T06:49:07.937Z",
+              "IsPinned": true,
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\Form1.cs",
+              "RelativeDocumentMoniker": "TowerDefense.GUI\\Form1.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\Form1.cs",
+              "RelativeToolTip": "TowerDefense.GUI\\Form1.cs",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAYwBoBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T06:53:54.081Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Troll.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\Troll.cs",
+              "RelativeDocumentMoniker": "TowerDefenseDLL\\Troll.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\Troll.cs",
+              "RelativeToolTip": "TowerDefenseDLL\\Troll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:11:47.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OyunYoneticisi.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\OyunYoneticisi.cs",
+              "RelativeDocumentMoniker": "TowerDefenseDLL\\OyunYoneticisi.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\OyunYoneticisi.cs",
+              "RelativeToolTip": "TowerDefenseDLL\\OyunYoneticisi.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv08AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:10:40.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OkcuKulesi.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\OkcuKulesi.cs",
+              "RelativeDocumentMoniker": "TowerDefenseDLL\\OkcuKulesi.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\OkcuKulesi.cs",
+              "RelativeToolTip": "TowerDefenseDLL\\OkcuKulesi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:10:28.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Kule.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\Kule.cs",
+              "RelativeDocumentMoniker": "TowerDefenseDLL\\Kule.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\Kule.cs",
+              "RelativeToolTip": "TowerDefenseDLL\\Kule.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:09:21.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "K\u0131rm\u0131z\u0131Troll.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\K\u0131rm\u0131z\u0131Troll.cs",
+              "RelativeDocumentMoniker": "TowerDefenseDLL\\K\u0131rm\u0131z\u0131Troll.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\K\u0131rm\u0131z\u0131Troll.cs",
+              "RelativeToolTip": "TowerDefenseDLL\\K\u0131rm\u0131z\u0131Troll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:09:15.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Mermi.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\Mermi.cs",
+              "RelativeDocumentMoniker": "TowerDefenseDLL\\Mermi.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\Mermi.cs",
+              "RelativeToolTip": "TowerDefenseDLL\\Mermi.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:50:49.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "H\u0131zl\u0131Dusman.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\H\u0131zl\u0131Dusman.cs",
+              "RelativeDocumentMoniker": "TowerDefenseDLL\\H\u0131zl\u0131Dusman.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\H\u0131zl\u0131Dusman.cs",
+              "RelativeToolTip": "TowerDefenseDLL\\H\u0131zl\u0131Dusman.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:09:07.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GucluOrk.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\GucluOrk.cs",
+              "RelativeDocumentMoniker": "TowerDefenseDLL\\GucluOrk.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\GucluOrk.cs",
+              "RelativeToolTip": "TowerDefenseDLL\\GucluOrk.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:09:01.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dusman.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\Dusman.cs",
+              "RelativeDocumentMoniker": "TowerDefenseDLL\\Dusman.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\Dusman.cs",
+              "RelativeToolTip": "TowerDefenseDLL\\Dusman.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAwwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:08:13.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BeyazTroll.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\BeyazTroll.cs",
+              "RelativeDocumentMoniker": "TowerDefenseDLL\\BeyazTroll.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\BeyazTroll.cs",
+              "RelativeToolTip": "TowerDefenseDLL\\BeyazTroll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T18:07:58.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TowerDefense.GUI",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\TowerDefense.GUI.csproj",
+              "RelativeDocumentMoniker": "TowerDefense.GUI\\TowerDefense.GUI.csproj",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\TowerDefense.GUI.csproj",
+              "RelativeToolTip": "TowerDefense.GUI\\TowerDefense.GUI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T09:07:33.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TopcuKulesi.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\TopcuKulesi.cs",
+              "RelativeDocumentMoniker": "TowerDefenseDLL\\TopcuKulesi.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefenseDLL\\TopcuKulesi.cs",
+              "RelativeToolTip": "TowerDefenseDLL\\TopcuKulesi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:15:52.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "TowerDefense.GUI\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\Properties\\Resources.resx",
+              "RelativeToolTip": "TowerDefense.GUI\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-05-14T09:07:38.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "TowerDefense.GUI\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\Form1.Designer.cs",
+              "RelativeToolTip": "TowerDefense.GUI\\Form1.Designer.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAjwLsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T16:43:09.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MenuEkrani.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\MenuEkrani.cs",
+              "RelativeDocumentMoniker": "TowerDefense.GUI\\MenuEkrani.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\MenuEkrani.cs [Tasar\u0131m]",
+              "RelativeToolTip": "TowerDefense.GUI\\MenuEkrani.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T20:17:00.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MenuEkrani.cs",
+              "DocumentMoniker": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\MenuEkrani.cs",
+              "RelativeDocumentMoniker": "TowerDefense.GUI\\MenuEkrani.cs",
+              "ToolTip": "C:\\Users\\bayar\\source\\repos\\TowerDefenseDLL\\TowerDefense.GUI\\MenuEkrani.cs",
+              "RelativeToolTip": "TowerDefense.GUI\\MenuEkrani.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAewE0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T20:19:43.118Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

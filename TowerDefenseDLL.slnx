@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TowerDefense.GUI/TowerDefense.GUI.csproj" Id="a65da580-deab-473a-9e6c-21a883ae6d90" />
+  <Project Path="TowerDefenseDLL/TowerDefense.Motor.csproj" />
+</Solution>
